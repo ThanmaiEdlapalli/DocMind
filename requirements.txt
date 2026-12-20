@@ -1,0 +1,34 @@
+# LangChain and Cohere
+langchain-core
+langchain-text-splitters
+langchain-cohere
+
+# PDF processing and OCR
+docling
+docling-core
+rapidocr
+onnxruntime
+numpy
+
+# Backend
+fastapi
+uvicorn[standard]
+python-multipart
+SQLAlchemy>=2.0,<3.0
+
+# PostgreSQL and vector search
+psycopg[binary]
+pgvector
+
+# Frontend
+streamlit
+requests
+
+# Authentication and configuration
+python-dotenv
+pwdlib[argon2]
+PyJWT
+email-validator
+
+pydantic
+

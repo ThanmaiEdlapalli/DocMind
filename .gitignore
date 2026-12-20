@@ -1,0 +1,44 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+
+# Local databases and uploaded documents
+backend/data/
+backend/uploads/
+backend/exports/
+
+# Backups and archives
+*.bak
+archive/
+
+# Frontend generated files
+node_modules/
+frontend_react_backup/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local test documents and backups
+backend/docmind_test.pdf
+*.bak
+*.bak.*
+
+# Local debug output
+*.log
+
+# Local utility and test files
+reset_password.py
+backend/debug_*.py
+backend/test_*.py
